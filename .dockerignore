@@ -19,3 +19,11 @@ frontend/ssl
 backend/ctester
 backend/etester
 backend/ftester
+
+# Keep private captures and mutable local data out of builder layers.
+frontend/e2e/fixtures/captures
+frontend/e2e/.tier2-sandboxes
+frontend/e2e/.tier2-sandbox-volumes
+backend/data
+backend/tmp
+backend/cmd/installer/**/log.json
